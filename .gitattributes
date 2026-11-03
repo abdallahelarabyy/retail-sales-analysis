@@ -1,0 +1,5 @@
+*.xlsx binary
+*.xls binary
+*.pbix binary
+*.csv text eol=crlf
+*.sql text
